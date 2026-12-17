@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اضغط هنا للتواصل</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Tajawal Arabic Font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        whatsapp: {
+                            DEFAULT: '#25D366',
+                            hover: '#1ebe5d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white min-h-screen w-full flex items-center justify-center m-0 p-4 font-arabic antialiased">
+
+    <!-- Single Centered WhatsApp Contact Button -->
+    <a 
+        href="https://whatsapp.com/channel/0029VbEYflw9xVJlg0Yad90Q" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="inline-flex items-center justify-center bg-whatsapp hover:bg-whatsapp-hover text-white font-bold text-xl sm:text-2xl px-10 py-4 rounded-2xl shadow-[0_8px_24px_rgba(37,211,102,0.3)] hover:shadow-[0_12px_28px_rgba(30,190,93,0.4)] transition-all duration-300 ease-out transform hover:-translate-y-0.5 active:translate-y-0 active:scale-95 focus:outline-none focus:ring-4 focus:ring-whatsapp/40 select-none"
+        aria-label="اضغط هنا للتواصل عبر واتساب"
+    >
+        اضغط هنا للتواصل
+    </a>
+
+</body>
+</html>
